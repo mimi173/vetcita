@@ -1,0 +1,13 @@
+=== RESUMEN DE PROCESAMIENTO DE CITAS ===
+
+CITAS ACEPTADAS (4):
+- Max (PERRO, 09:00) -> S/ 60,00
+- Michi (GATO, 11:00) -> S/ 60,00
+- Piolín (AVE, 17:00) -> S/ 45,00
+- Luna (GATO, 08:00) -> S/ 40,00
+
+CITAS RECHAZADAS (2):
+- Bugs -> Motivo: Especie no atendida: 'CONEJO'. Solo se atienden PERRO, GATO y AVE.
+- Rocky -> Motivo: Horario no atendido: 19:00. El horario de atención es de 08:00 a 17:00 inclusive.
+
+MONTO TOTAL RECAUDADO: S/ 205,00

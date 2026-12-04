@@ -1,0 +1,17 @@
+BITÁCORA DE COMANDOS
+Estudiante: 
+Código: 
+Sistema operativo: Windows 11 / Fedora 45 (borre el que no corresponda)
+
+Registre cada comando con su salida real, copiada de la consola. Si un comando
+falla, registre el error, su diagnóstico y la corrección aplicada.
+
+BLOQUE 1: CASOS PRÁCTICOS
+
+=== Pregunta 1 ===
+
+=== Pregunta 2 ===
+
+=== Pregunta 3 ===
+
+=== Pregunta 4 ===

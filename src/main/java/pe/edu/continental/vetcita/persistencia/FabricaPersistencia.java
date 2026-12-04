@@ -3,6 +3,11 @@ package pe.edu.continental.vetcita.persistencia;
 import jakarta.persistence.EntityManagerFactory;
 import jakarta.persistence.PersistenceConfiguration;
 
+package pe.edu.continental.vetcita.persistencia;
+
+import jakarta.persistence.EntityManagerFactory;
+import jakarta.persistence.PersistenceConfiguration;
+
 /**
  * Crea la EntityManagerFactory sin archivo persistence.xml (JPA 3.2).
  * Cree una sola fábrica al iniciar la aplicación y ciérrela al terminar.
@@ -18,8 +23,8 @@ public final class FabricaPersistencia {
     public static EntityManagerFactory crear(ConfiguracionBd bd) {
         return new PersistenceConfiguration(UNIDAD)
                 .provider(PROVEEDOR)
-                // TODO Pregunta 3-B: registre aquí cada entidad, por ejemplo:
-                // .managedClass(MiEntidad.class)
+                .managedClass(Mascota.class)
+                .managedClass(Cita.class)
                 .property(PersistenceConfiguration.JDBC_URL, bd.url())
                 .property(PersistenceConfiguration.JDBC_USER, bd.usuario())
                 .property(PersistenceConfiguration.JDBC_PASSWORD, bd.clave())

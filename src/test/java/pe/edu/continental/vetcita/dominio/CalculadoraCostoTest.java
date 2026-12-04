@@ -55,4 +55,5 @@ class CalculadoraCostoTest {
         assertThrows(EspecieNoAtendidaException.class, () ->
                 Especie.desdeTexto("CONEJO"));
     }
+
 }
